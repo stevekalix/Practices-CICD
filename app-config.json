@@ -5,6 +5,7 @@
     "env_variables": {
         "DB_URL": "jdbc:mysql://mysql-b84e500-msr962005-ac1b.i.aivencloud.com:17388/defaultdb?sslMode=REQUIRED",
         "DB_USERNAME": "avnadmin",
+        "DB_PASSWORD": "AVNS_A-MtOthKA0ylm_dWbAR"
      
     },
     "memory": 512,
